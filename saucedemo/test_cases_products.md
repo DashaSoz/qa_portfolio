@@ -1,10 +1,10 @@
-# Product test cases examples
+# Product and cart test cases examples
 
 - Browser: Firefox 154.0.1 (64-bit)
 - OS: macOS Ventura 13.7.8
 - Date: 11/29/2026
 
-## TC-01: Verify product sorting by ascending price 
+## TC-PR-001: Verify product sorting by ascending price 
 
 **Precondition:** 
 - User standard_user is logged in to https://www.saucedemo.com.
@@ -20,7 +20,7 @@
 
 **Status:** Pass  
 
-## TC-02: Verify product sorting by Name (A to Z)
+## TC-PR-002: Verify product sorting by Name (A to Z)
 
 **Precondition:** 
 - User standard_user is logged in to https://www.saucedemo.com.
@@ -38,7 +38,7 @@ Products are displayed in alphabetical order, from A to Z.
 
 **Status:** Pass
 
-## TC-03: Verify adding a product to the cart
+## TC-PR-003: Verify adding a product to the cart
 
 **Precondition:** 
 - User standard_user is logged in to https://www.saucedemo.com.
@@ -63,7 +63,7 @@ Products are displayed in alphabetical order, from A to Z.
 
 **Status:** Pass
 
-## TC-04: Verify removing a product from the cart
+## TC-PR-004: Verify removing a product from the cart
 
 **Precondition:** 
 - User standard_user is logged in to https://www.saucedemo.com. 
