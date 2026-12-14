@@ -24,7 +24,7 @@
 
 **Status:** Pass
 
-### TC-CHK-002: Verify canceling checkout from the Overview page
+## TC-CHK-002: Verify canceling checkout from the Overview page
 
 **Preconditions:**
 - User is logged in as `standard_user`.
