@@ -31,3 +31,6 @@ Practice project using Python and Selenium WebDriver.
 Python project demonstrating API requests and file uploading.
 
 [View project](https://github.com/DashaSoz/qapy-142_kursovaya/blob/main/dog_folder_3.py)
+
+### SQL databases practice
+[View project](https://drive.google.com/drive/folders/1aWZwBtVWXWHoxJ-0KAkkbNX0KbDYFNxa)
